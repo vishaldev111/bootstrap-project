@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">\
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+
+  <style>
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+     
+    .nav-proj:hover{
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      
+    }
+
+    html {
+      scroll-padding-top: 80px;
+    }
+
+    .nav-tittle {
+      justify-content: end;
+      font-size: 15px;
+
+    }
+
+    .home-button {
+      margin-top: 400px;
+      margin-left: 550px;
+
+    }
+
+    .b-bac {
+      background-color: rgba(0, 0, 0, 0.75);
+      border-radius: 50px;
+      overflow: hidden;
+      margin: 0px 5px;
+    }
+
+    .nav-total {
+      margin-left: 2px;
+      width: 100%;
+      margin-top: -32px;
+      position: fixed;
+      z-index: 5;
+    }
+
+    .btn-s {
+      border-radius: 50px;
+
+    }
+
+    body {
+
+      height: 1000vh;
+    }
+
+
+    .nav-barder {
+      border: 1px solid rgba(128, 128, 128, 0.4);
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      padding: 7px 15px;
+
+      backdrop-filter: blur(5px);
+      align-items: center;
+    }
+
+    .dr-con {
+      background: transparent;
+      color: rgb(250, 250, 250);
+      background-color: rgba(10, 10, 10, 0.2);
+    }
+
+    .d-grid {
+      margin-top: 370px;
+      margin-left: 550px;
+    }
+
+    .btn-w {
+      background-color: rgba(5, 8, 187, 0.39);
+      color: rgb(38, 204, 80);
+      border: 1px solid rgba(128, 128, 128, 0.603);
+      border-radius: 10px;
+
+      text-decoration: none;
+
+    }
+
+    .about-me {
+      margin-top: 300px;
+
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+
+    }
+
+    .headline {
+      justify-content: center;
+    }
+
+    .skill-con {
+      margin-top: 200px;
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      gap: 10px;
+    }
+
+    .card-skill {
+      z-index: 0;
+      border: 1px solid rgba(255, 255, 255, 0.363);
+      background-color: rgba(0, 0, 0, 0.75);
+      display: inline-block;
+    }
+
+    .card-s {
+
+      margin-top: 200px;
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      gap: 10px;
+    }
+
+    .modal-1 {
+      background-color: rgba(2, 0, 0, 0.5);
+      backdrop-filter: blur(4px);
+    }
+
+    .ca-in {
+
+      height: 200px;
+    }
+
+    .slide-contact {
+      margin-top: 200px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      border-radius: 7px;
+    }
+
+    .card-c {
+      background-color: rgba(128, 128, 128, 0.2);
+      backdrop-filter: blur(5px);
+      border-radius: 7px;
+      height: 400px;
+      border: 1px solid rgb(25, 157, 190);
+      width: 350px;
+      margin-left: 350px;
+      padding: 15px;
+    }
+
+    .card-a {
+
+      backdrop-filter: blur(5px);
+      border-radius: 7px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      padding: 15px;
+    }
+
+    .card-c {
+
+      backdrop-filter: blur(5px);
+      border-radius: 7px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      padding: 15px;
+    }
+
+    .slide-contact1 {
+      margin-top: 200px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+      background-color: rgba(0, 0, 0, 0.75);
+      width: 1140px;
+      border-radius: 10px;
+      margin-left: 100px;
+
+    }
+
+    .c-c {
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      height: 150px;
+      margin-left: 50px;
+      width: 200px;
+      margin-top: 10px;
+      border-radius: 50px;
+    }
+
+    .btn-view {
+      margin-left: 100px;
+    }
+
+    .footer-end {
+      margin-top: 280px;
+
+    }
+
+
+    .btn-social {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 18px;
+      line-height: 40px;
+      text-align: center;
+      color: white;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .btn-social:hover {
+      opacity: 0.8;
+      transform: scale(1.1);
+    }
+
+    #qwe {
+      position: relative;
+      bottom: -300px;
+    }
+
+    body {
+      background-image: url(bg.jfif);
+      background-repeat: no-repeat;
+      height: 500px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    body {
+      background-color: rgb(4, 57, 53);
+
+    }
+
+    .touch-out {
+      margin-left: -270px;
+
+    }
+
+    .card-b:hover {
+      background-color: rgba(0, 0, 0, 0.76);
+      border-radius: 8px;
+      border: 1px solid rgba(0, 0, 255, 0.5);
+    }
+
+
+
+
+
+
+
+
+
+    @media (max-width: 991px) {
+      #home {
+        justify-content: flex-start;
+        align-items: flex-start;
+      }
+
+      .body {
+        background-image: url(bg.jfif);
+        width: 100%;
+      }
+
+      .nav-total {
+        justify-content: space-between;
+        width: 1000px;
+        margin-top: px;
+      }
+
+      .navlink {
+        margin-left: -147px;
+
+      }
+
+      .navlink1 {
+        margin-left: -133px;
+      }
+
+      .nav-other1 {
+        margin-left: 85px;
+      }
+
+
+      .card-a {
+        margin-left: 0;
+        margin-top: 0;
+        width: 300px;
+
+      }
+
+      .c-c {
+        margin-left: 500;
+      }
+
+      .card-c img {
+        width: 200px;
+        border-radius: 10px;
+        margin-left: 130px;
+      }
+
+      .card-c {
+        height: auto;
+        width: 500px;
+        margin-left: 80px;
+        padding: 20px;
+      }
+
+      .slide-contact1 {
+        margin-top: 100px;
+        border: 1px solid rgba(0, 0, 255, 0.5);
+        background-color: rgba(0, 0, 0, 0.75);
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+      }
+
+      .home-button {
+        margin-top: 160px;
+        margin-left: 400px;
+      }
+
+      .me-pho {
+        width: 300px;
+      }
+
+      .about-me {
+        margin-top: 400px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      #home {
+        justify-content: flex-start;
+        align-items: flex-start;
+      }
+
+      body {
+        background-image: url(bg.jfif);
+        width: 100%;
+      }
+
+      .nav-total {
+        justify-content: space-between;
+        width: 100%;
+        margin-top: -30px;
+      }
+
+      .navlink {
+        margin-left: -150px;
+      }
+
+      .navlink1 {
+        margin-left: -137px;
+      }
+
+      .nav-other1 {
+        margin-left: 10px;
+        border: none;
+      }
+
+      .nav-other:hover {
+        border: 1px solid blue;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 0, 0.75);
+      }
+
+      .card-a {
+        margin-left: 0;
+
+        margin-top: 20px;
+        width: 260px;
+      }
+
+      .card-c img {
+        width: 180px;
+        border-radius: 10px;
+        margin-left: 80px;
+      }
+
+
+      .card-c {
+        height: auto;
+        width: 400px;
+        margin-left: 95px;
+        padding: 15px;
+      }
+
+      .slide-contact1 {
+        margin-top: 40px;
+        border: 1px solid rgba(0, 0, 255, 0.5);
+        background-color: rgba(0, 0, 0, 0.75);
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+      }
+
+      .home-button {
+        margin-top: 230px;
+        margin-left: 29x0px;
+      }
+
+      .me-pho {
+        width: 280px;
+      }
+
+      .about-me {
+        margin-top: 240px;
+      }
+    }
+
+
+
+
+
+
+
+    @media (max-width: 576px) {
+      #home {
+        justify-content: flex-start;
+        align-items: flex-start;
+      }
+
+      .body {
+        background-image: url(bg.jfif);
+        width: 100%;
+      }
+
+      .nav-total {
+        justify-content: space-between;
+        width: 100%;
+        margin-top: -31px;
+      }
+
+      .navlink {
+        margin-left: -150px;
+      }
+
+      .navlink1 {
+        margin-left: -135px;
+      }
+
+      .nav-other1 {
+        margin-left: 10px;
+        border: none;
+      }
+
+      .nav-other:hover {
+        border: 1px solid blue;
+        border-radius: 5px;
+        background-color: rgba(0, 0, 0, 0.75);
+      }
+
+      .card-a {
+        margin-left: 0;
+        margin-top: 20px;
+        width: 220px;
+      }
+
+
+
+      .card-c img {
+        width: 150px;
+        border-radius: 10px;
+        margin-left: 90px;
+      }
+
+      .card-c {
+        height: auto;
+        width: 350px;
+        margin-left: 15px;
+        padding: 10px;
+      }
+
+      .slide-contact1 {
+        margin-top: 40px;
+        border: 1px solid rgba(0, 0, 255, 0.5);
+        background-color: rgba(0, 0, 0, 0.75);
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+      }
+
+      .home-button {
+        margin-top: 220px;
+        margin-left: 190px;
+      }
+
+      .me-pho {
+        width: 240px;
+      }
+
+      .about-me {
+        margin-top: 250px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <span id="qwe"></span>
+
+
+  <nav class="navbar nav-total navbar-expand-lg  navbar-dark ">
+    <div class="container-fluid nav-barder ">
+
+      <a class="navbar-brand fw-bold" href="#">Dk jaguar</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse  fw-bold ms-5 ps-2  nav-tittle" id="navbarSupportedContent">
+        <ul class="navbar-nav me-1 ms-5 justify-content-between px-5 vis-move">
+          <li class="nav-item px-3">
+            <a class="nav-link navlink " href="#">Home</a>
+          </li>
+          <li class="nav-item px-3">
+            <a class="nav-link navlink" href="#about">About</a>
+          </li>
+          <li class="nav-item px-3">
+            <a class="nav-link navlink" href="#skills-me">Skills</a>
+          </li>
+
+
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle navlink1" href="#project" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Project
+            </a>
+            <ul class="navbar-nav">
+              <li class="nav-item dropdown">
+
+                <ul class="dropdown-menu dropdown-menu-dark nav-barder" aria-labelledby="navbarDarkDropdownMenuLink">
+                  <li><a class="dropdown-item nav-proj" href="#pr1">HTML</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr2">CSS</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr3">REACT</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr4">BOOTSTRAP</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr5">SQL</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr6">PYTHON</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr7">WEB DESIGNER</a></li>
+                  <li><a class="dropdown-item nav-proj" href="#pr8">DATABASE DESIGNER</a></li>
+
+
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3 navlink" href="#experience">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 navlink" href="#carouselExampleSlidesOnly">Testimonials</a>
+          </li>
+          <li class="nav-item px-3">
+            <a class="nav-link navlink" href="#touch">Contact</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+
+          <button class="btn btn-outline-info  text-light btn-s" type="submit"><a class="btn p-1 text-danger"
+              href="#qwe">Go back</a></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="home-button">
+    <a href="#project">
+      <button class=" border border-primary b-bac text-light fw-bold p-2 ">
+        View project
+      </button>
+    </a>
+    <a href="#about">
+      <button class=" border border-primary b-bac text-light fw-bold p-2 ">
+        About
+      </button>
+    </a>
+  </div>
+
+
+  <div id="about">
+    <div class="container about-me  ">
+      <div class="hedline text-center text-primary ">
+        <h1 class="border-bottom">About me</h1>
+      </div>
+      <div class="row">
+
+        <div class=" col-md-12 col-lg-6 primary ps-4 mt-2 gap-2">
+          <img src="ab.jfif" class="w-50 ms-5 h-75 mt-5 me-photo"><br>
+
+        </div>
+        <div class=" col-md-12 col-lg-6 text-warning pb-5">
+          <h3 class="text-light mt-2">
+            WHO I AM
+          </h3><br>
+          <p>
+            A highly motivated and quick-learning individual with a strong foundation in electrical work gained through
+            two years of practical experience in my hometown. Having successfully completed all subjects in the Diploma
+            in Electrical and Electronics Engineering (DEEE) with a first-class distinction, I am now expanding my
+            technical skillset through a full-stack development course.including HTML and CSS. At 21 years of age, I
+            bring a unique
+            blend of hands-on electrical expertise and a burgeoning proficiency in web technologies. This combination
+            allows for a diverse perspective and a problem-solving approach rooted in both the physical and digital
+            worlds.
+          </p>
+          <h4 class="text-primary">HTML</h4>
+          <div class="progress">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75"
+              aria-valuemin="0" aria-valuemax="100" style="width: 80%">80%</div>
+          </div>
+          <h4 class="text-success">CSS</h4>
+          <div class="progress">
+
+            <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar"
+              aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 85%">85%</div>
+          </div>
+          <h4 class="text-info">BOOTSTRAP</h4>
+          <div class="progress">
+            <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar"
+              aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 15%">15%</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+  <div class="container about-me skill-con p-3 position-relative " id="skills-me">
+    <div class="sk-tittle text-center text-primary pt-2 pb-5">
+      <h3 class="border-bottom">
+        MY SKILLS
+      </h3>
+    </div>
+
+    <div class="row d-flex ">
+      <div class="col-12 col-md-6 col-lg-4  text-center  ">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <i class="bi bi-filetype-html skill-icon bg-warning"></i>
+          <div class="card-body">
+            <h5 class="card-title text-light">HTML</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in html
+              .</p>
+            <div class="progress">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar"
+                aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 80%">80%</div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-4 col-sm-12  text-center">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <i class="bi bi-filetype-css bg-warning skills"></i>
+          <div class="card-body">
+            <h5 class="card-title text-light">CSS</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in css
+              .</p>
+            <div class="progress">
+              <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75"
+                aria-valuemin="0" aria-valuemax="100" style="width: 90%">90%</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-4  text-center">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <i class="bi bi-filetype-jsx bg-warning skill-icon "></i>
+
+          <div class="card-body">
+            <h5 class="card-title text-light">REACT</h5>
+            <p class="card-text text-warning">I am studying full strack course but react lession is going to current.
+            </p>
+            <div class="progress">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-secondary" role="progressbar"
+                aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 90%">90%</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+
+      <div class="col-12 col-md-6 col-lg-4 justify-content-center text-center">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <i class="bi bi-bootstrap-reboot bg-warning skill-icon"></i>
+          <div class="card-body">
+            <h5 class="card-title text-light">BOOTSTRAP</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in bootstrap
+              .</p>
+            <div class="progress">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" role="progressbar"
+                aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%">10%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <div class="col-12 col-md-6 col-lg-4  text-center">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <i class="bi bi-filetype-sql bg-warning skill-icon"></i>
+
+          <div class="card-body">
+            <h5 class="card-title text-light">SQL</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in sql
+              .</p>
+            <div class="progress">
+              <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar"
+                aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 85%">85%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container card-s px-5" id="experience">
+    <div class="tittle text-center text-primary pt-3 pb-5">
+      <h3 class="border-bottom">MY EXPERIENCE</h3>
+    </div>
+    <div class="row pb-4 mb-4 ms-5 gap-3">
+      <div class=" col-10">
+        <div class="card card-skill">
+          <div class="card-body">
+            <h5 class="card-title text-light">Fronted Developer</h5>
+            <p class="card-text text-info">
+              <span class="text-danger">Place | San Francisco |<br>
+                Year | 2022 |</span><br>
+              Developed and maintained responsive user interfaces for platform improoving user engagement by 15%.
+            </p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal3">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class=" col-10">
+        <div class="card card-skill">
+          <div class="card-body">
+            <h5 class="card-title text-light">Junior Web Developer</h5>
+            <p class="card-text text-info"><span class="text-danger">Place | Australia |<br>
+                Year | 2020 |</span><br>
+              Built and developed over 15 client websites using HTML,CSS,and javascript,meeting all project deadines .
+            </p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-10">
+        <div class="card card-skill">
+          <div class="card-body">
+            <h5 class="card-title text-light">Marketing Assistant</h5>
+            <p class="card-text text-info">
+              <span class="text-danger">Place | New York |<br>
+                Year | 2018 |</span><br>
+              managed social media campaigns across multiple platform New York city, increasing online reach by 30%
+            </p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-10">
+        <div class="card card-skill">
+          <div class="card-body">
+            <h5 class="card-title text-light">Coustomer Service</h5>
+            <p class="card-text text-info"><span class="text-danger">Place | Boston |<br>
+                Year | 2016 |</span><br> provided excellent customer support,resolving an average of 50 inquires daily
+              with 95% satisfaction rate.</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger" id="exampleModalLabel">Coustomer Service</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Retail |connection| Boston,MA<br>
+          September 2016-december-2017<br><br>
+          *provided excellent customer support,resolving an average of 50 inquiries daily with a 95% satisfaction
+          rate<br>
+          *trained new team members on product knowledge and customer service best practices.<br>
+          *identified and escalated complex customer issuse to seniour management for resolution.<br>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-tittle text-danger" id="exampleModalLabel1">Marketing Assistant</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Marketing Group | New York |<br>
+          january 2018-April-2020<br><br>
+          *Managed social media campaingns across multiple platforms,increasing online reach by 30%.<br>
+          *Create compelling marketing content including blog posts and email newsletters.<br>
+          *Analyzed campaign performance date to identity trends and optimize future stategies.<br>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger" id="exampleModalLabel2">Junior Web Developer</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Websolution inc.| Australia |<br>
+          May 2020-April-2022<br><br>
+          *Built and developed over 15 client websites using HTML,CSS,and javascript,meeting all project deadlines.<br>
+          *Assisted in debugging and troubleshooting website issues,reducing bug reports by 25%.<br>
+          *Contributed to the development of custom wordpress themes and plugines.<br>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger" id="exampleModalLabel3">Fronted Developer</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Techcrop| San Francisco,CA |<br>
+          August 2022-April-2022<br><br>
+          *Developed and maintained responsive user interfaces for a SaaS platform,improving user engagement by 15%.<br>
+          *Collaborated with design and backend teams to implement new features,reducing development cycles by 10%.<br>
+          *Optimized existing codebase for improve performance,resulting in a 20% faster page load time.<br>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container about-me skill-con p-3 position-relative" id="project">
+    <div class="sk-tittle text-center text-primary pt-2 pb-5">
+      <h3 class="border-bottom">
+        MY PROJECTS
+      </h3>
+    </div>
+
+    <div class="row d-flex" id="pr1">
+      <div class="col-lg-4 col-md-6 text-center  ">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class="  justify-content-center h-75 card-img-top" src="ht.jfif" alt="HTML Project screenshot">
+          <div class="card-body">
+            <h5 class="card-title text-light">HTML</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in html and im create one
+              project
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalH">
+              More Details
+            </button>
+
+
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class=" col-lg-4 col-md-6  text-center" id="pr2">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class=" h-75 justify-content-center card-img-top" src="css2.jpg" alt="html" />
+          <div class="card-body">
+            <h5 class="card-title text-light">CSS</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in css im create one css
+              project
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalC">
+              More Details
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class=" col-lg-4 col-md-6  text-center" id="pr3">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class="h-75 card-img-top" src="css1.png" alt="react" />
+
+          <div class="card-body">
+            <h5 class="card-title text-light">REACT</h5>
+            <p class="card-text text-warning">I am studying full strack course but react lession is going to current so
+              this is basic project.
+            </p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalR">
+              More Details
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+
+
+      <div class="  col-lg-4 col-md-6 text-center" id="pr4">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class=" h-50 align-items-center card-img-top" src="boo.jpg">
+          <div class="card-body">
+            <h5 class="card-title text-light">BOOTSTRAP</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in bootstrap so im creste
+              project
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalBO">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <div class="col-lg-4 col-md-6  text-center" id="pr5">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class="card-img-top  ca-im" src="sql.png" alt="sql" />
+
+          <div class="card-body">
+            <h5 class="card-title text-light">SQL</h5>
+            <p class="card-text text-warning">I am studying full strack course so im creste project sql
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalS">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class=" col-lg-4 col-md-6  text-center" id="pr6">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class="card-img-top  ca-im" src="pay.webp" alt="sql" />
+
+          <div class="card-body">
+            <h5 class="card-title text-light">PYTHON</h5>
+            <p class="card-text text-warning">I am studying full strack course so im creste project Paython
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalP">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class=" col-lg-4 col-md-6  text-center" id="pr7">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class="card-img-top  ca-im" src="web1.jfif" alt="sql" />
+
+          <div class="card-body">
+            <h5 class="card-title text-light">WEB DESIGNER</h5>
+            <p class="card-text text-warning">I am studying full strack course so i finished in Paython
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalWE">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class=" col-lg-4 col-md-6  text-center" id="pr8">
+        <div class="card border card-skill mb-3" style="width: 18rem;">
+          <img class="card-img-top  ca-im" src="data.jpg" alt="">
+
+          <div class="card-body">
+            <h5 class="card-title text-light">DATABASE DESIGN</h5>
+            <p class="card-text text-warning">I am study database disign so im create projrct
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalDA">
+              More Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="modal fade" id="exampleModalR" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelR"><img
+                class="border border-1 border-primary rounded w-50 h-50 " src="css1.png"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>REACT</H3>
+            </span><br>
+            I am currently studying a React course and have created a basic React case study.<br>
+            This project demonstrates my understanding of React components and JSX.<br>
+            I built a simple, interactive user interface using state and props.<br>
+            The case study helps me practice building dynamic, single-page applications.<br>
+            It reflects my growing skills in modern front-end development with React.<br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="modal fade" id="exampleModalH" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelH"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="ht.jfif"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>HTML</H3>
+            </span><br>
+            I have completed an HTML course and created a basic HTML case study.<br>
+            This project demonstrates my understanding of HTML structure and tags.<br>
+            I included elements like headings, paragraphs, images, and links.<br>
+            The layout is simple, responsive, and easy to navigate.<br>
+            This case study reflects my foundational skills in web development.<br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="exampleModalC" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelC"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="css2.jpg"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>CSS</H3>
+            </span><br>
+            I have completed an HTML course and created a basic CSS case study.<br>
+            This project shows my skills in structuring web pages with HTML and styling with CSS.<br>
+            I used CSS to design layouts, apply colors, and enhance visual appearance.<br>
+            The case study includes styled text, images, buttons, and simple animations.<br>
+            It reflects my foundational knowledge of front-end web development.<br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="modal fade" id="exampleModalBO" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelBO"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="boo.jpg"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>BOOTSTRAP</H3>
+            </span><br>
+            I have completed a Bootstrap course and created a basic Bootstrap case study.<br>
+            This project showcases my ability to build responsive and mobile-friendly web pages.<br>
+            I used Bootstrap components like navbar, cards, buttons, and grid system.<br>
+            The design is clean, consistent, and adapts well to different screen sizes.<br>
+            This case study highlights my foundational skills in modern web design using Bootstrap.<br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="exampleModalS" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelS"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="sql.png"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>SQL</H3>
+            </span><br>
+            I have completed an SQL course and created a basic CSS case study.<br>
+            This project reflects my understanding of database queries and web design.<br>
+            I used SQL to manage and retrieve data from databases efficiently.<br>
+            In the CSS case study, I styled web elements to improve user experience.<br>
+            Together, these skills show my progress in both back-end and front-end development.<br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="modal fade" id="exampleModalP" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelP"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="pay.webp"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>PAYTHON</H3>
+            </span><br>
+            I am currently studying a Python course and have created a basic Python case study.<br>
+            This project demonstrates my understanding of Python syntax and core concepts.<br>
+            I used variables, loops, functions, and conditional statements in the case study.<br>
+            The project helped me practice problem-solving and logical thinking with code.<br>
+            It reflects my growing skills in programming and software development using Python.<br>
+
+
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="exampleModalWE" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelWE"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="web1.jfif"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>WEB DESIGN</H3>
+            </span><br>
+            I am currently studying a Web Design course and have created a basic web design case study.<br>
+            This project demonstrates my understanding of layout, color theory, and typography.<br>
+            I designed a clean and user-friendly interface using modern design principles.<br>
+            The case study includes wireframes, mockups, and a responsive layout.<br>
+            It reflects my growing skills in creating visually appealing and functional websites.
+            <br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="exampleModalDA" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog ">
+        <div class="modal-content modal-1 text-info">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger  text-center" id="exampleModalLabelDA"><img
+                class="border border-1 border-primary rounded-3 w-50 h-50 " src="data.jpg"> </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <span class="text-light">
+              <H3>DATABASE DESIGN</H3>
+            </span><br>
+            I am currently studying a Database Design course and have created a basic database design case study.<br>
+            This project demonstrates my understanding of data modeling and relational database concepts.<br>
+            I designed tables, defined relationships, and used ER diagrams to structure the database.<br>
+            The case study shows how data can be organized efficiently for real-world applications.<br>
+            It reflects my growing skills in designing well-structured and scalable databases.<br>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div id="carouselExampleSlidesOnly" class="carousel slide slide-contact1 ps-5 pb-5 row" data-bs-ride="carousel">
+    <div class="sk-tittle text-center text-primary  pt-2  pb-5">
+      <h3 class="border-bottom">CLIENT TESTIMONIALS</h3>
+    </div>
+    <div class="carousel-inner row">
+      <div class="carousel-item active">
+        <div class="card card-c mx-auto col-lg-4 col-md-6 text-center">
+          <img src="cl1.avif" class="card-img-top d-block broder-primary c-c" alt="10">
+          <div class="card-body">
+            <h5 class="card-title text-light pt-3">JOHN</h5>
+            <p class="card-text text-warning mt-4">He is a electrical things hole sale company charman
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalCL1">
+              View
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item ">
+        <div class="card card-c col-lg-4 col-md-6 text-center">
+          <img src="cl2.jfif" class="card-img-top d-block broder-primary c-c" alt="10">
+          <div class="card-body">
+            <h5 class="card-title text-light pt-3">MANI</h5>
+            <p class="card-text text-warning mt-4">He is a 5star restorant owner
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalCL2">
+              View
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item ">
+        <div class="card card-c col-lg-4 col-md-6 text-center">
+          <img src="cl3.jfif" class="card-img-top d-block c-c" alt="10">
+          <div class="card-body">
+            <h5 class="card-title text-light pt-3">ALISA</h5>
+            <p class="card-text text-warning mt-4">She is a cake bakery owner
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalCL3">
+              View
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item ">
+        <div class="card card-c col-lg-4 col-md-6 text-center">
+          <img src="cl4.jfif" class="card-img-top d-block c-c" alt="10">
+          <div class="card-body">
+            <h5 class="card-title text-light pt-3">BANU</h5>
+            <p class="card-text text-warning mt-4"> She is tea shop owner
+              .</p>
+            <button type="button" class="btn btn-success border border-warning" data-bs-toggle="modal"
+              data-bs-target="#exampleModalCL4">
+              View
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="modal fade" id="exampleModalCL1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger  text-center" id="exampleModalLabelCL1"><img
+              class="border border-1 border-primary rounded-3 w-25 h-50 " src="cl1.avif"> </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <span class="text-light">
+            <H3>JOHN CENA</H3>
+          </span><br>
+          He is runs a wholesale electrical shop, supplying a wide range of electrical goods and components.<br> He
+          deals with retailers, builders, and contractors, offering competitive prices and bulk deals.<br> With strong
+          industry connections, he ensures timely delivery and high-quality products.<br>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div class="modal fade" id="exampleModalCL2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger  text-center" id="exampleModalLabelCL2"><img
+              class="border border-1 border-primary rounded-3 w-25 h-50 " src="cl2.jfif"> </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <span class="text-light">
+            <H3>ROMAN REINGS</H3>
+          </span><br>
+          He is the owner of a luxurious 5-star hotel, known for its exceptional service and elegant ambiance.<br>
+          The hotel offers premium accommodations, fine dining, and world-class amenities for guests. He takes pride
+          in<br>
+          maintaining high standards and ensuring a memorable experience for every visitor.<br>
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div class="modal fade" id="exampleModalCL3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger  text-center" id="exampleModalLabelCL3"><img
+              class="border border-1 border-primary rounded-3 w-25 h-50 " src="cl3.jfif"> </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <span class="text-light">
+            <H3>ALISA</H3>
+          </span><br>
+          She is the owner of a popular cake bakery, known for its delicious and beautifully crafted cakes.<br> From
+          custom birthday cakes to elegant wedding designs, the bakery offers a wide variety of sweet treats.<br> With a
+          passion for baking and quality ingredients, my friend ensures every cake delights the customer.
+          <br>
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+  <div class="modal fade" id="exampleModalCL4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content modal-1 text-info">
+        <div class="modal-header">
+          <h5 class="modal-title text-danger  text-center" id="exampleModalLabelCL3"><img
+              class="border border-1 border-primary rounded-3 w-25 h-50 " src="cl4.jfif"> </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <span class="text-light">
+            <H3>BANU</H3>
+          </span><br>
+          She is the owner of a tea shop that serves a variety of flavorful and refreshing teas.<br> From traditional
+          chai to unique herbal blends, the shop attracts tea lovers from all around.<br> With a cozy atmosphere and
+          friendly service, it has become a favorite spot for relaxation and conversation.
+          <br>
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container  ">
+    <form class="row g-3 slide-contact justify-content-center" id="touch">
+      <div class="sk-tittle text-center text-primary pt-2 pb-3">
+        <h3 class="border-bottom">GET IN TOUCH</h3>
+      </div>
+      <div class="col-12 col-md-6 col-lg-6">
+        <label for="validationServer01" class="form-label text-primary">Name</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text"><i class="bi bi-person-circle"></i></span>
+          <input type="text" class="form-control is-valid text-dark" id="validationServer01" value="Mark" required>
+          <div class="valid-feedback">
+            Looks good!
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-6">
+        <label for="validationServer02" class="form-label text-primary">Email</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text"><i class="bi bi-envelope-at-fill"></i></span>
+          <input type="email" class="form-control is-valid text-dark" id="validationServer02" required>
+          <div class="valid-feedback">
+            Looks good!
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6">
+        <label for="validationServerUsername" class="form-label text-primary">Phone</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text"><i class="bi bi-phone"></i></span>
+          <input type="number" class="form-control is-invalid" id="validationServerUsername" required>
+          <div class="invalid-feedback">
+            Please choose a number.
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6">
+        <label for="validationServer03" class="form-label text-primary">Password</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text"><i class="bi bi-lock"></i></span>
+          <input type="password" class="form-control is-invalid" id="validationServer03" required>
+          <div class="invalid-feedback">
+            Please provide a valid password.
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6">
+        <label for="validationServer03" class="form-label text-primary">Message</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text"><i class="bi bi-chat-left-dots-fill"></i></span>
+          <textarea class="form-control is-invalid" id="validationServer03" required></textarea>
+          <div class="invalid-feedback">
+            Please enter a message.
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6">
+        <label for="validationServer04" class="form-label text-primary">Inquiry type</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text"><i class="bi bi-card-image"></i></span>
+          <select class="form-select is-invalid" id="validationServer04" required>
+            <option selected disabled value="">Choose...</option>
+            <option>Course</option>
+            <option>web development</option>
+            <option>web design</option>
+            <option>python course</option>
+          </select>
+          <div class="invalid-feedback">
+            Please select a valid option.
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6  col-lg-6">
+        <div class="form-check py-3">
+          <input class="form-check-input is-invalid " type="checkbox" value="" id="invalidCheck3" required>
+          <label class="form-check-label " for="invalidCheck3">
+            Agree to terms and conditions
+          </label>
+          <div class="invalid-feedback ">
+            You must agree before submitting.
+          </div>
+        </div>
+        <div class="pb-4">
+          <button class="btn btn-primary" type="submit">Submit form</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+
+
+
+
+  <footer class=" bg-dark text-white pt-4 pb-2 footer-end">
+    <div class="container text-center text-md-start">
+      <div class="row">
+
+
+        <div class="col-md-4 mb-3">
+          <h5 class="text-uppercase">About Us</h5>
+          <p>We create modern, responsive websites using the latest web technologies. Follow us for updates.</p>
+        </div>
+
+
+        <div class="col-md-4 mb-3">
+          <h5 class="text-uppercase">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#qwe" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+            <li><a href="#touch" class="text-white text-decoration-none">Contact</a></li>
+            <li><a href="#skills-me" class="text-white text-decoration-none">Skills</a></li>
+            <li><a href="#experience" class="text-white text-decoration-none">Experience</a></li>
+            <li><a href="#carouselExampleSlidesOnly" class="text-white text-decoration-none">Testimonials</a></li>
+          </ul>
+        </div>
+
+
+        <div class="col-md-4 mb-3">
+          <h5 class="text-uppercase">Follow Us</h5>
+          <div class="d-flex justify-content-center justify-content-md-start">
+            <a href="https://www.facebook.com/" class="btn btn-outline-light btn-social mx-1"
+              style="background-color: #3b5998;"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/login" class="btn btn-outline-light btn-social mx-1"
+              style="background-color: #1da1f2;"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/" class="btn btn-outline-light btn-social mx-1"
+              style="background-color: #e4405f;"><i class="fab fa-instagram"></i></a>
+            <a href="https://in.linkedin.com/" class="btn btn-outline-light btn-social mx-1"
+              style="background-color: #0077b5;"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="text-center mt-3">
+      <small>&copy; 2025 YourWebsite. All rights reserved.</small>
+    </div>
+  </footer>
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+</html>
+
+</html>
